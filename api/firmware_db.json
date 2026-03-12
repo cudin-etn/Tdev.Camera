@@ -1,0 +1,169 @@
+{
+  "Sony A7 IV": {
+    "latest": "REPLACE_ME",
+    "release_date": "YYYY-MM-DD",
+    "download_url": "",
+    "notes": "Update this entry with verified firmware data."
+  },
+  "Sony A7R V": {
+    "latest": "REPLACE_ME",
+    "release_date": "YYYY-MM-DD",
+    "download_url": "",
+    "notes": "Update this entry with verified firmware data."
+  },
+  "Sony A7C": {
+    "latest": "REPLACE_ME",
+    "release_date": "YYYY-MM-DD",
+    "download_url": "",
+    "notes": "Update this entry with verified firmware data."
+  },
+  "Sony A7S III": {
+    "latest": "REPLACE_ME",
+    "release_date": "YYYY-MM-DD",
+    "download_url": "",
+    "notes": "Update this entry with verified firmware data."
+  },
+  "Sony ZV-E1": {
+    "latest": "REPLACE_ME",
+    "release_date": "YYYY-MM-DD",
+    "download_url": "",
+    "notes": "Update this entry with verified firmware data."
+  },
+
+  "Nikon Zf": {
+    "latest": "REPLACE_ME",
+    "release_date": "YYYY-MM-DD",
+    "download_url": "",
+    "notes": "Update this entry with verified firmware data."
+  },
+  "Nikon Z6 II": {
+    "latest": "REPLACE_ME",
+    "release_date": "YYYY-MM-DD",
+    "download_url": "",
+    "notes": "Update this entry with verified firmware data."
+  },
+  "Nikon Z8": {
+    "latest": "REPLACE_ME",
+    "release_date": "YYYY-MM-DD",
+    "download_url": "",
+    "notes": "Update this entry with verified firmware data."
+  },
+  "Nikon Z9": {
+    "latest": "REPLACE_ME",
+    "release_date": "YYYY-MM-DD",
+    "download_url": "",
+    "notes": "Update this entry with verified firmware data."
+  },
+  "Nikon Z fc": {
+    "latest": "REPLACE_ME",
+    "release_date": "YYYY-MM-DD",
+    "download_url": "",
+    "notes": "Update this entry with verified firmware data."
+  },
+
+  "Canon EOS R5": {
+    "latest": "REPLACE_ME",
+    "release_date": "YYYY-MM-DD",
+    "download_url": "",
+    "notes": "Update this entry with verified firmware data."
+  },
+  "Canon EOS R6": {
+    "latest": "REPLACE_ME",
+    "release_date": "YYYY-MM-DD",
+    "download_url": "",
+    "notes": "Update this entry with verified firmware data."
+  },
+  "Canon EOS R6 Mark II": {
+    "latest": "REPLACE_ME",
+    "release_date": "YYYY-MM-DD",
+    "download_url": "",
+    "notes": "Update this entry with verified firmware data."
+  },
+  "Canon EOS R8": {
+    "latest": "REPLACE_ME",
+    "release_date": "YYYY-MM-DD",
+    "download_url": "",
+    "notes": "Update this entry with verified firmware data."
+  },
+  "Canon EOS R3": {
+    "latest": "REPLACE_ME",
+    "release_date": "YYYY-MM-DD",
+    "download_url": "",
+    "notes": "Update this entry with verified firmware data."
+  },
+
+  "Fujifilm X-T5": {
+    "latest": "REPLACE_ME",
+    "release_date": "YYYY-MM-DD",
+    "download_url": "",
+    "notes": "Update this entry with verified firmware data."
+  },
+  "Fujifilm X-H2": {
+    "latest": "REPLACE_ME",
+    "release_date": "YYYY-MM-DD",
+    "download_url": "",
+    "notes": "Update this entry with verified firmware data."
+  },
+  "Fujifilm X-H2S": {
+    "latest": "REPLACE_ME",
+    "release_date": "YYYY-MM-DD",
+    "download_url": "",
+    "notes": "Update this entry with verified firmware data."
+  },
+  "Fujifilm X100VI": {
+    "latest": "REPLACE_ME",
+    "release_date": "YYYY-MM-DD",
+    "download_url": "",
+    "notes": "Update this entry with verified firmware data."
+  },
+  "Fujifilm GFX100 II": {
+    "latest": "REPLACE_ME",
+    "release_date": "YYYY-MM-DD",
+    "download_url": "",
+    "notes": "Update this entry with verified firmware data."
+  },
+
+  "Panasonic S5 II": {
+    "latest": "REPLACE_ME",
+    "release_date": "YYYY-MM-DD",
+    "download_url": "",
+    "notes": "Update this entry with verified firmware data."
+  },
+  "Panasonic S5 IIX": {
+    "latest": "REPLACE_ME",
+    "release_date": "YYYY-MM-DD",
+    "download_url": "",
+    "notes": "Update this entry with verified firmware data."
+  },
+  "Panasonic GH6": {
+    "latest": "REPLACE_ME",
+    "release_date": "YYYY-MM-DD",
+    "download_url": "",
+    "notes": "Update this entry with verified firmware data."
+  },
+  "Panasonic S1R II": {
+    "latest": "REPLACE_ME",
+    "release_date": "YYYY-MM-DD",
+    "download_url": "",
+    "notes": "Update this entry with verified firmware data."
+  },
+
+  "OM System OM-1": {
+    "latest": "REPLACE_ME",
+    "release_date": "YYYY-MM-DD",
+    "download_url": "",
+    "notes": "Update this entry with verified firmware data."
+  },
+  "OM System OM-1 Mark II": {
+    "latest": "REPLACE_ME",
+    "release_date": "YYYY-MM-DD",
+    "download_url": "",
+    "notes": "Update this entry with verified firmware data."
+  },
+  "Olympus E-M1 Mark III": {
+    "latest": "REPLACE_ME",
+    "release_date": "YYYY-MM-DD",
+    "download_url": "",
+    "notes": "Update this entry with verified firmware data."
+  }
+}
