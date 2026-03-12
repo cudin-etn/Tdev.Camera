@@ -19,8 +19,8 @@ struct FirmwareEntry {
     notes: String,
 }
 
-const MODELS_URL: &str = "https://tdev.site/api/camera_models.json";
-const FIRMWARE_URL: &str = "https://tdev.site/api/firmware_db.json";
+const MODELS_URL: &str = "https://raw.githubusercontent.com/cudin-etn/Tdev.Camera/refs/heads/main/api/camera_models.json";
+const FIRMWARE_URL: &str = "https://raw.githubusercontent.com/cudin-etn/Tdev.Camera/refs/heads/main/api/firmware_db.json";
 
 #[tauri::command]
 pub async fn get_latest_firmware(brand: String, model: String) -> Result<Option<FirmwareLookupResult>, String> {

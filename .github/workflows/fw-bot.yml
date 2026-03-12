@@ -1,0 +1,46 @@
+name: Auto Crawler Firmware
+
+# Thiết lập thời gian chạy tự động
+on:
+  schedule:
+    # Chạy vào lúc 00:00 UTC (Tức 7h sáng giờ VN) vào mỗi sáng Thứ 2 hàng tuần
+    - cron: '0 0 * * 1'
+  # Cho phép anh có 1 nút bấm "Run workflow" trên web GitHub để test bằng tay lúc nào cũng được
+  workflow_dispatch:
+
+# Cấp quyền cho Bot được phép ghi đè (commit) file mới vào repo của anh
+permissions:
+  contents: write
+
+jobs:
+  scrape-and-update:
+    runs-on: ubuntu-latest
+
+    steps:
+      # 1. Tải toàn bộ code của anh về server ảo của Github
+      - name: Checkout Repository
+        uses: actions/checkout@v4
+
+      # 2. Cài đặt môi trường Node.js (phiên bản 20)
+      - name: Setup Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: '20'
+
+      # 3. Chui vào thư mục crawler và cài đồ nghề (axios, cheerio)
+      - name: Install Dependencies
+        working-directory: ./crawler
+        run: npm install
+
+      # 4. Kích hoạt Bot chạy cào dữ liệu
+      - name: Run Crawler Bot
+        working-directory: ./crawler
+        run: node index.js
+
+      # 5. Kiểm tra xem có data mới không, nếu có thì tự động Commit & Push đè file JSON lên Github
+      - name: Commit and Push Changes
+        run: |
+          git config --global user.name "Tdev-Bot"
+          git config --global user.email "bot@tdev.site"
+          git add api/firmware_db.json
+          git diff --quiet && git diff --staged --quiet || (git commit -m "Tự động cập nhật Database Firmware" && git push)

@@ -1,0 +1,20 @@
+[
+  {
+    "brand": "Fujifilm",
+    "model": "X-T30",
+    "url": "https://fujifilm-x.com/global/support/download/firmware/cameras/x-t30/",
+    "parser_type": "fujifilm"
+  },
+  {
+    "brand": "Fujifilm",
+    "model": "X-T5",
+    "url": "https://fujifilm-x.com/global/support/download/firmware/cameras/x-t5/",
+    "parser_type": "fujifilm"
+  },
+  {
+    "brand": "Nikon",
+    "model": "Zf",
+    "url": "https://downloadcenter.nikonimglib.com/en/products/624/Z_f.html",
+    "parser_type": "nikon"
+  }
+]

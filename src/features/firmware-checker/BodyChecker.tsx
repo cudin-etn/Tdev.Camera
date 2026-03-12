@@ -70,7 +70,7 @@ export default function BodyChecker({ isScanning, usbError, connectedCam, onScan
       <motion.div
         initial={false}
         animate={{ 
-          height: showResult ? 100 : 420,
+          height: showResult ? 100 : 360,
           borderRadius: showResult ? 32 : 40 
         }}
         transition={appleTransition}
