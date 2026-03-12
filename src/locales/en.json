@@ -1,0 +1,95 @@
+{
+  "appTitle": "Tdev.Camera",
+  "menu": {
+    "body": "Camera Body",
+    "lens": "Lenses",
+    "flasher": "Firmware Flasher",
+    "settings": "Settings",
+    "bodyDesc": "Check camera body",
+    "lensDesc": "Check lens",
+    "flasherDesc": "Flash device firmware",
+    "settingsDesc": "Customize the app"
+  },
+  "sidebar": {
+  "introTitle": "Camera firmware utility",
+  "introDesc": "Clean workspace for body, lens and firmware tools."
+},
+  "settings": {
+    "title": "System Settings",
+    "desc": "Customize the appearance and language of Tdev.Camera",
+    "tabs": {
+      "appearance": "Appearance",
+      "language": "Language",
+      "donate": "Donate"
+    },
+    "appearance": {
+      "title": "Display Mode"
+    },
+    "language": {
+      "title": "Application Language"
+    },
+    "donate": {
+      "title": "Support Tdev.Studio",
+      "desc": "This app is developed entirely for free. If you find it useful, buy me a coffee to help keep the servers running!",
+      "btn": "Buy me a Coffee ☕"
+    }
+  },
+  "checker": {
+    "title": "Body Checker",
+    "subtitle": "Connect your camera via USB to detect the device and prepare for firmware inspection.",
+    "scanUsb": "Scan Device",
+    "scanning": "Scanning",
+    "keepCableConnected": "Keep the cable connected while the system checks your device.",
+    "connectCamera": "Connect your camera to begin.",
+    "noDeviceFound": "No device found. Please check the cable and power on your camera.",
+    "deviceInfo": "Device Info",
+    "brand": "Brand",
+    "model": "Model",
+    "manufacturer": "Manufacturer",
+    "connectionMode": "Connection Mode",
+    "vendorId": "Vendor ID",
+    "productId": "Product ID",
+    "firmware": "Firmware",
+    "currentFirmware": "Current Firmware",
+    "latestFirmware": "Latest Firmware",
+    "notAvailableYet": "Not available yet",
+    "waitingDatabase": "Waiting for compatibility data",
+    "copyDeviceInfo": "Copy Device Info",
+    "copied": "Copied",
+    "connected": "Connected",
+    "unsupported": "Unsupported",
+    "waiting": "Waiting for device",
+    "idleTitle": "No camera body detected",
+    "ready": "Ready",
+    "idle": "Idle",
+    "supported": "Supported",
+    "unknown": "Unknown",
+    "detection": "Detection",
+    "support": "Support",
+    "errorTitle": "Connection Error",
+    "errorDesc": "Please check the cable, camera power and device permissions.",
+  "releaseDate": "Release date"
+},
+"home": {
+  "title": "Camera firmware workspace",
+  "subtitle": "Check, download and guide firmware updates for camera bodies, lenses and compatible devices.",
+  "open": "Open",
+  "bodyTitle": "Body",
+  "bodyDesc": "Check firmware, download files and view update guidance.",
+  "lensTitle": "Lens",
+  "lensDesc": "Semi-auto firmware lookup with mount-aware guidance.",
+  "flashTitle": "Flash",
+  "flashDesc": "Limited support for compatible devices and file-copy workflows."
+},
+"lookup": {
+  "title": "Firmware Lookup",
+  "subtitle": "Enter a camera model to check the latest firmware without connecting a device.",
+  "search": "Search",
+  "searching": "Searching",
+  "modelPlaceholder": "Enter camera model (example: Sony A7 IV)",
+  "canonicalModel": "Canonical Model",
+  "latestFirmware": "Latest Firmware",
+  "releaseDate": "Release Date",
+  "noRecord": "No firmware record found for this model"
+}
+}

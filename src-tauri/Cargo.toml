@@ -1,0 +1,40 @@
+[package]
+name = "tdevcamera"
+version = "0.1.0"
+description = "Tdev.Camera – Camera firmware utility built with Tauri"
+authors = ["Tdev.Studio"]
+edition = "2021"
+license = "MIT"
+
+[lib]
+# Separate library name to avoid Windows binary conflicts
+name = "tdevcamera_lib"
+crate-type = ["staticlib", "cdylib", "rlib"]
+
+[build-dependencies]
+tauri-build = { version = "2", features = [] }
+
+[dependencies]
+# Core Tauri runtime
+tauri = { version = "2", features = ["macos-private-api"] }
+reqwest = { version = "0.11", features = ["json"] }
+tokio = { version = "1", features = ["full"] }
+
+
+# Tauri plugins
+tauri-plugin-opener = "2"
+
+# Serialization
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+
+# USB communication
+rusb = "0.9"
+
+# Error handling and diagnostics (future-proofing)
+thiserror = "1"
+anyhow = "1"
+
+# Logging support
+log = "0.4"
+env_logger = "0.11"

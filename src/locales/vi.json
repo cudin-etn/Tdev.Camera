@@ -1,0 +1,95 @@
+{
+  "appTitle": "Tdev.Camera",
+  "menu": {
+    "body": "Thân máy",
+    "lens": "Ống kính",
+    "flasher": "Nạp firmware",
+    "settings": "Cài đặt",
+    "bodyDesc": "Kiểm tra thân máy",
+    "lensDesc": "Kiểm tra ống kính",
+    "flasherDesc": "Nạp firmware thiết bị",
+    "settingsDesc": "Tùy chỉnh ứng dụng"
+  },
+  "sidebar": {
+    "introTitle": "Tiện ích firmware máy ảnh",
+    "introDesc": "Không gian làm việc gọn gàng cho kiểm tra thân máy, ống kính và firmware."
+  },
+  "home": {
+    "title": "Không gian firmware máy ảnh",
+    "subtitle": "Kiểm tra, tải về và hướng dẫn cập nhật firmware cho thân máy, ống kính và thiết bị tương thích.",
+    "open": "Mở",
+    "bodyTitle": "Thân máy",
+    "bodyDesc": "Kiểm tra firmware, tải file và xem hướng dẫn cập nhật.",
+    "lensTitle": "Ống kính",
+    "lensDesc": "Tra cứu bán tự động firmware và hướng dẫn theo ngàm.",
+    "flashTitle": "Flash",
+    "flashDesc": "Hỗ trợ giới hạn cho thiết bị tương thích và workflow chép file."
+  },
+  "settings": {
+    "title": "Cài đặt hệ thống",
+    "desc": "Tùy chỉnh giao diện và ngôn ngữ của Tdev.Camera",
+    "tabs": {
+      "appearance": "Giao diện",
+      "language": "Ngôn ngữ",
+      "donate": "Donate"
+    },
+    "appearance": {
+      "title": "Chế độ hiển thị"
+    },
+    "language": {
+      "title": "Ngôn ngữ ứng dụng"
+    },
+    "donate": {
+      "title": "Ủng hộ Tdev.Studio",
+      "desc": "Ứng dụng được phát triển hoàn toàn miễn phí. Nếu bạn thấy hữu ích, hãy mời mình một ly cafe để có thêm động lực duy trì server nhé!",
+      "btn": "Buy me a Coffee ☕"
+    }
+  },
+  "checker": {
+    "title": "Kiểm tra thân máy",
+    "subtitle": "Kết nối máy ảnh qua USB để nhận diện thiết bị và chuẩn bị cho bước kiểm tra firmware.",
+    "scanUsb": "Quét thiết bị",
+    "scanning": "Đang quét",
+    "keepCableConnected": "Giữ nguyên kết nối cáp trong khi hệ thống kiểm tra thiết bị.",
+    "connectCamera": "Kết nối máy ảnh với máy tính để bắt đầu.",
+    "noDeviceFound": "Không tìm thấy thiết bị. Hãy kiểm tra cáp và bật nguồn máy ảnh.",
+    "deviceInfo": "Thông tin thiết bị",
+    "brand": "Hãng",
+    "model": "Model",
+    "manufacturer": "Nhà sản xuất",
+    "connectionMode": "Chế độ kết nối",
+    "vendorId": "Vendor ID",
+    "productId": "Product ID",
+    "firmware": "Firmware",
+    "currentFirmware": "Firmware hiện tại",
+    "latestFirmware": "Firmware mới nhất",
+    "notAvailableYet": "Chưa truy vấn",
+    "waitingDatabase": "Đang chờ dữ liệu tương thích",
+    "copyDeviceInfo": "Sao chép thông tin thiết bị",
+    "copied": "Đã sao chép",
+    "connected": "Đã kết nối",
+    "unsupported": "Chưa hỗ trợ",
+    "waiting": "Đang chờ thiết bị",
+    "idleTitle": "Chưa phát hiện thân máy",
+    "ready": "Sẵn sàng",
+    "idle": "Chờ",
+    "supported": "Hỗ trợ",
+    "unknown": "Chưa rõ",
+    "detection": "Nhận diện",
+    "support": "Hỗ trợ",
+    "errorTitle": "Lỗi kết nối",
+    "errorDesc": "Vui lòng kiểm tra cáp, nguồn máy và quyền truy cập thiết bị.",
+    "releaseDate": "Ngày phát hành"
+  },
+  "lookup": {
+    "title": "Tra cứu firmware",
+    "subtitle": "Nhập model máy ảnh để kiểm tra firmware mới nhất mà không cần kết nối thiết bị.",
+    "search": "Tra cứu",
+    "searching": "Đang tìm",
+    "modelPlaceholder": "Nhập model máy ảnh (ví dụ: Sony A7 IV)",
+    "canonicalModel": "Model chuẩn",
+    "latestFirmware": "Firmware mới nhất",
+    "releaseDate": "Ngày phát hành",
+    "noRecord": "Không tìm thấy dữ liệu firmware cho model này"
+  }
+}

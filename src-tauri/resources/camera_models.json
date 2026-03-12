@@ -1,0 +1,41 @@
+{
+  "Sony": {
+    "ILCE-7M4": "Sony A7 IV",
+    "ILCE-7RM5": "Sony A7R V",
+    "ILCE-7C": "Sony A7C",
+    "ILCE-7SM3": "Sony A7S III",
+    "ZV-E1": "Sony ZV-E1"
+  },
+  "Nikon": {
+    "Zf": "Nikon Zf",
+    "Z 6_2": "Nikon Z6 II",
+    "Z 8": "Nikon Z8",
+    "Z 9": "Nikon Z9",
+    "Z fc": "Nikon Z fc"
+  },
+  "Canon": {
+    "EOS R5": "Canon EOS R5",
+    "EOS R6": "Canon EOS R6",
+    "EOS R6m2": "Canon EOS R6 Mark II",
+    "EOS R8": "Canon EOS R8",
+    "EOS R3": "Canon EOS R3"
+  },
+  "Fujifilm": {
+    "X-T5": "Fujifilm X-T5",
+    "X-H2": "Fujifilm X-H2",
+    "X-H2S": "Fujifilm X-H2S",
+    "X100VI": "Fujifilm X100VI",
+    "GFX100II": "Fujifilm GFX100 II"
+  },
+  "Panasonic": {
+    "DC-S5M2": "Panasonic S5 II",
+    "DC-S5M2X": "Panasonic S5 IIX",
+    "DC-GH6": "Panasonic GH6",
+    "DC-S1RM2": "Panasonic S1R II"
+  },
+  "OM System": {
+    "OM-1": "OM System OM-1",
+    "OM-1 Mark II": "OM System OM-1 Mark II",
+    "E-M1 Mark III": "Olympus E-M1 Mark III"
+  }
+}

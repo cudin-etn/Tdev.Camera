@@ -1,0 +1,153 @@
+@import "tailwindcss";
+@custom-variant dark (&:where(.dark, .dark *));
+
+@layer base {
+  :root {
+    --bg-gradient-from: #f1f5f9;
+    --bg-gradient-via: #e9eefc;
+    --bg-gradient-to: #dbe4f0;
+
+    --text-primary: #0f172a;
+    --text-secondary: #475569;
+
+    --surface-glass: rgba(255, 255, 255, 0.96);
+    --surface-glass-strong: rgba(255, 255, 255, 1);
+    --surface-ring: rgba(15, 23, 42, 0.10);
+    --surface-shadow: 0 24px 70px rgba(15, 23, 42, 0.16);
+
+    --btn-gradient-from: #0ea5e9;
+    --btn-gradient-via: #3b82f6;
+    --btn-gradient-to: #8b5cf6;
+  }
+
+  html,
+  body {
+    background-color: var(--bg-gradient-from);
+    margin: 0;
+    padding: 0;
+    font-size: 14px;
+    font-family:
+      "Inter",
+      -apple-system,
+      BlinkMacSystemFont,
+      "Segoe UI",
+      Roboto,
+      sans-serif;
+  }
+
+  body {
+    color: var(--text-primary);
+    text-rendering: optimizeLegibility;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+
+  button,
+  input,
+  textarea,
+  select {
+    font: inherit;
+  }
+
+  button {
+    -webkit-tap-highlight-color: transparent;
+  }
+
+  * {
+    box-sizing: border-box;
+  }
+
+  .dark {
+    --bg-gradient-from: #020617;
+    --bg-gradient-via: #020617;
+    --bg-gradient-to: #020617;
+
+    --text-primary: #f8fafc;
+    --text-secondary: #94a3b8;
+
+    --surface-glass: rgba(255, 255, 255, 0.045);
+    --surface-glass-strong: rgba(255, 255, 255, 0.07);
+    --surface-ring: rgba(255, 255, 255, 0.06);
+    --surface-shadow: 0 30px 80px rgba(2, 6, 23, 0.34);
+
+    --btn-gradient-from: #0ea5e9;
+    --btn-gradient-via: #2563eb;
+    --btn-gradient-to: #7c3aed;
+  }
+}
+
+#root {
+  @apply h-screen w-screen overflow-hidden text-[var(--text-primary)] antialiased transition-colors duration-500;
+  background-color: var(--bg-gradient-from);
+  background-image:
+    radial-gradient(circle at top right, rgba(14,165,233,0.10), transparent 28%),
+    radial-gradient(circle at bottom left, rgba(139,92,246,0.10), transparent 30%),
+    linear-gradient(135deg, var(--bg-gradient-from) 0%, var(--bg-gradient-via) 48%, var(--bg-gradient-to) 100%);
+}
+
+@keyframes subtle-bounce {
+  0%,
+  100% {
+    transform: translateY(0);
+  }
+  50% {
+    transform: translateY(-4px);
+  }
+}
+
+.hover-bounce:hover {
+  animation: subtle-bounce 0.35s ease;
+}
+
+@layer utilities {
+  .app-surface {
+    background: var(--surface-glass);
+    box-shadow: var(--surface-shadow);
+    border: 1px solid var(--surface-ring);
+    backdrop-filter: blur(22px);
+    -webkit-backdrop-filter: blur(22px);
+  }
+
+  .app-surface-strong {
+    background: var(--surface-glass-strong);
+    box-shadow: var(--surface-shadow);
+    border: 1px solid var(--surface-ring);
+    backdrop-filter: blur(26px);
+    -webkit-backdrop-filter: blur(26px);
+  }
+
+  .app-gradient-button {
+    background-image: linear-gradient(
+      90deg,
+      var(--btn-gradient-from) 0%,
+      var(--btn-gradient-via) 52%,
+      var(--btn-gradient-to) 100%
+    );
+  }
+
+  .text-secondary {
+    color: var(--text-secondary);
+  }
+}
+
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+::-webkit-scrollbar-thumb {
+  background-color: rgba(100, 116, 139, 0.24);
+  border-radius: 999px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background-color: rgba(100, 116, 139, 0.42);
+}
+
+aside::-webkit-scrollbar {
+  display: none;
+}
